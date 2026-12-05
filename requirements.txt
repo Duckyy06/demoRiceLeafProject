@@ -1,0 +1,12 @@
+torch
+torchvision
+open_clip_torch
+Pillow
+numpy
+pandas
+scikit-learn
+streamlit
+matplotlib
+tqdm
+PyYAML
+requests

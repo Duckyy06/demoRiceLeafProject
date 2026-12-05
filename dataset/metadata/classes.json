@@ -1,0 +1,84 @@
+{
+  "classes": [
+    {
+      "id": 0,
+      "name": "Healthy",
+      "name_vi": "Lá khỏe mạnh",
+      "plant_part": "Lá",
+      "aliases": ["healthy", "normal", "healthy_leaf", "healthyleaf"],
+      "symptoms_vi": "Phiến lá xanh đều tự nhiên, bề mặt nhẵn, không có vết đốm, sọc cháy, quầng vàng hay vệt cạo trắng."
+    },
+    {
+      "id": 1,
+      "name": "Bacterial Leaf Blight",
+      "name_vi": "Bệnh bạc lá",
+      "plant_part": "Lá",
+      "aliases": ["bacterialleafblight", "bacterialblight", "blb", "bacterial_leaf_blight", "bacterial_blight"],
+      "symptoms_vi": "Vết bệnh xuất phát từ chóp lá hoặc mép lá dạng vệt xanh tái như luộc nước sôi, sau chuyển vàng xám đến trắng bạc chạy dọc rìa lá với đường ranh giới gợn sóng."
+    },
+    {
+      "id": 2,
+      "name": "Brown Spot",
+      "name_vi": "Bệnh đốm nâu",
+      "plant_part": "Lá",
+      "aliases": ["brownspot", "brown_spot"],
+      "symptoms_vi": "Các đốm nhỏ hình tròn hoặc bầu dục rải rác trên phiến lá như hạt vừng, tâm nâu hoặc xám nhạt, viền nâu sẫm, thường có quầng vàng bao quanh."
+    },
+    {
+      "id": 3,
+      "name": "Rice Hispa",
+      "name_vi": "Sâu gai hại lúa",
+      "plant_part": "Lá",
+      "aliases": ["ricehispa", "hispa", "rice_hispa"],
+      "symptoms_vi": "Các vệt sọc trắng dài chạy song song với gân lá do biểu bì và mô xanh bị cạo hoặc đục rỗng, làm phiến lá có từng mảng trắng mỏng khô xác."
+    },
+    {
+      "id": 4,
+      "name": "Leaf Blast",
+      "name_vi": "Bệnh đạo ôn lá",
+      "plant_part": "Lá",
+      "aliases": ["leafblast", "blast", "riceblast", "leaf_blast"],
+      "symptoms_vi": "Vết bệnh điển hình hình thoi (mắt én), hai đầu nhọn, tâm màu xám tro hoặc trắng xám, bao quanh bởi viền nâu sẫm hoặc nâu đỏ."
+    },
+    {
+      "id": 5,
+      "name": "Leaf Scald",
+      "name_vi": "Bệnh cháy đầu lá",
+      "plant_part": "Lá",
+      "aliases": ["leafscald", "scald", "leaf_scald"],
+      "symptoms_vi": "Vết bệnh thường lan từ chóp lá hoặc rìa lá với các đường vân đồng tâm sáng tối xen kẽ dạng gợn sóng, vùng bệnh chuyển nâu nhạt đến xám khô."
+    },
+    {
+      "id": 6,
+      "name": "Tungro",
+      "name_vi": "Bệnh vàng lùn (Tungro)",
+      "plant_part": "Lá",
+      "aliases": ["tungro", "ricetungro", "rice_tungro"],
+      "symptoms_vi": "Lá chuyển màu vàng cam hoặc vàng tươi bắt đầu từ chóp lá lan dần xuống bẹ, lá non có thể hơi xoắn nhẹ hoặc xuất hiện các chấm nâu rỉ nhỏ."
+    },
+    {
+      "id": 7,
+      "name": "Neck Blast",
+      "name_vi": "Bệnh đạo ôn cổ bông",
+      "plant_part": "Cổ bông",
+      "aliases": ["neckblast", "neck_blast", "panicleblast"],
+      "symptoms_vi": "Đốt cổ bông ngay dưới bông lúa chuyển màu nâu thâm đến đen xám, teo tóp hoặc thối gãy khiến bông lúa phía trên bị khô trắng."
+    },
+    {
+      "id": 8,
+      "name": "Narrow Brown Spot",
+      "name_vi": "Bệnh gạch nâu",
+      "plant_part": "Lá",
+      "aliases": ["narrowbrownspot", "narrow_brown_spot", "narrowbrownleafspot"],
+      "symptoms_vi": "Các vệt đốm hẹp và ngắn dạng đường gạch thẳng chạy song song với gân lá, màu nâu sẫm đến nâu đỏ khá đồng nhất."
+    },
+    {
+      "id": 9,
+      "name": "Sheath Blight",
+      "name_vi": "Bệnh khô vằn",
+      "plant_part": "Bẹ lá & Lá",
+      "aliases": ["sheathblight", "sheath_blight"],
+      "symptoms_vi": "Vết bệnh trên bẹ lá hoặc lan lên lá dưới dạng đốm loang lớn hình bầu dục không đều (dạng vằn da hổ), tâm xám trắng hoặc xanh xám, viền nâu sẫm rõ rệt."
+    }
+  ]
+}

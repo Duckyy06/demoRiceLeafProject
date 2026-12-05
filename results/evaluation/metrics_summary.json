@@ -1,0 +1,14 @@
+{
+  "raw": {
+    "total_samples": 6711,
+    "present_classes": 10,
+    "accuracy": 0.8999,
+    "macro_f1": 0.8944
+  },
+  "cleaned": {
+    "total_samples": 6711,
+    "present_classes": 10,
+    "accuracy": 0.8999,
+    "macro_f1": 0.8944
+  }
+}
